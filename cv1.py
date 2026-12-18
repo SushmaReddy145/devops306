@@ -9,3 +9,4 @@ else:
     cv2.imshow("myimage", img)
     cv2.waitKey(0)          
     cv2.destroyAllWindows()     
+print("cv3.imread")
